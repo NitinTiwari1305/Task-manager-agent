@@ -1,0 +1,7 @@
+langgraph
+python-dotenv
+langchain-core
+langchain-google-genai
+langchain
+pydantic
+todoist-api-python
